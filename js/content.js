@@ -185,7 +185,7 @@
   }
 
   const formDeadline = document.querySelector('.yandex-form-heading p');
-  if (formDeadline) formDeadline.innerHTML = 'Просим заполнить анкету до <u>30.11.2026</u>';
+  if (formDeadline) formDeadline.innerHTML = 'Просим заполнить анкету до <u>07.12.2026</u>';
 
   const gallery = document.querySelector('.gallery-track');
   const slides = gallery ? Array.from(gallery.querySelectorAll('.gallery-slide')) : [];
